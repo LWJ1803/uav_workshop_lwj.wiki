@@ -47,7 +47,7 @@ Names that may be used to describe a flying object or machine without a pilot on
 <br><br>
 5. Explore the Drone/UAV regulations in Korea, specifically in regions where you are residing?
 
-Unmanned aerial vehicles weighing less than 25kg can fly at an altitude of less than 150m, except in controlled areas and prohibited flight areas
+Unmanned aerial vehicles weighing less than 25kg can fly at an altitude of less than 150m, except in controlled areas and prohibited flight areas <br>
 ![](http://www.molit.go.kr/mltm/images/policy2/qna/policy_qna_210226_02.png)
 <br>
 ### Security facilities
