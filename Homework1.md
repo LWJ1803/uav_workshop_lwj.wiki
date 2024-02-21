@@ -53,5 +53,5 @@ Unmanned aerial vehicles weighing less than 25kg can fly at an altitude of less 
 ### Security facilities
 **P518** : the vicinity of the armistice line **P73** : the northern part of Seoul <br>
 ### nuclear power generation facilities
-**P61** : Kori Nuclear Power Plant, Busan  **P62** : Wolseong Nuclear Power Plant, Gyeongju  **P63** : Hanbit Nuclear Power Plant, Yeonggwang <br>
+**P61** : Kori Nuclear Power Plant, Busan **P62** : Wolseong Nuclear Power Plant, Gyeongju <br>**P63** : Hanbit Nuclear Power Plant, Yeonggwang
 **P64** : Uljin, Hanul Nuclear Power Plant **P65** : Daejeon, Nuclear Research Institute
